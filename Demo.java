@@ -24,7 +24,7 @@ public class Demo extends Component implements ActionListener {
     public Demo(JFrame frame) {
         this.frame = frame;
         try {
-            bi = ImageIO.read(new File("default.jpg"));
+            bi = ImageIO.read(new File("imgs/default.jpg"));
             w = bi.getWidth(null);
             h = bi.getHeight(null);
             if (bi.getType() != BufferedImage.TYPE_INT_RGB) {
