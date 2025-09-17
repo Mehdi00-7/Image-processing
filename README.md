@@ -38,7 +38,7 @@ This project is a Java Swing application for interactive image processing. It al
 ## Screenshot
 
 ![alt text](image.png)
-![alt text](<Screenshot from 2025-09-17 13-50-17.png>)
+![alt text](image2.png)
 
 ## Author
 
